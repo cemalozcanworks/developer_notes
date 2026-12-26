@@ -1,0 +1,14 @@
+Minecraft Hibrit Sunucu:
+
+Paper MC yazılımı üzerinden, EaglerCraft Web oyuncularını, Bedrock Oyuncularını, Tek bir Sunucuda oynanabilir duruma Getiriyoruz.
+
+https://github.com/PlanetDogeCodes/EaglerXPaper 
+https://modrinth.com/plugin/geyser
+https://modrinth.com/plugin/viaversion *viabackwards *viarewind
+
+Artık 3 farklı platformda (Java PC Standalone, Bedrock, EaglerMC) aynı sunucuda oynamak mümkün.
+
+ViaVersion, GeyserMC ve EaglerXPaper eklentilerini kullanarak, proxy kullanmadan, üç platformda (Java PC, Bedrock, Eagler) Paper 26.2 localhost sunucumuza eş zamanlı olarak başarıyla bağlandık.
+*EagerCraft istemcisinde zaman zaman bağlantı kopmaları yaşanabilir.
+
+Adrese ön ek (ws:// veya wss://) eklemek bazı sorunları çözebilir.
