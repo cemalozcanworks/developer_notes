@@ -1,2 +1,2 @@
-# developer_notes
-developer notes
+# Geliştiricinin Notları
+bu depo'da bazı uygulamalar ve sistemler için yöntemler anlatıyoruz.
